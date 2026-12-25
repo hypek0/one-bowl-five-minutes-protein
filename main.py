@@ -1,13 +1,15 @@
+# Quick white bean and smoked salmon salad, ready in four minutes.
 from pathlib import Path
 
 
 def main():
     fragments = [
-        "Whisk 200g Greek yogurt, ",
-        "100g cottage cheese, ",
-        "1 tbsp peanut butter, cinnamon and honey; ",
-        "top with 30g granola and banana — ",
-        "38g protein, tastes like cheesecake that lifts.",
+        "Warm 160g white beans ",
+        "with 60g smoked salmon; ",
+        "add 20g rye crisps, ",
+        "dill and lemon; ",
+        "34g protein, ready in 4 minutes — ",
+        "a salad that quietly replaced lunch.",
     ]
     text = "".join(fragments)
     output_dir = Path("/output")
